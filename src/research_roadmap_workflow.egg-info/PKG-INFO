@@ -1,0 +1,131 @@
+Metadata-Version: 2.4
+Name: research-roadmap-workflow
+Version: 0.1.0
+Summary: Automated research roadmap workflow with multi-agent orchestration
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: openai>=1.40.0
+Requires-Dist: python-docx>=1.1.2
+Requires-Dist: python-pptx>=0.6.23
+Requires-Dist: pypdf>=5.0.0
+
+# Research Roadmap Workflow
+
+This project builds an automated workflow for generating research roadmap visuals from text documents or PPT pages.
+
+## Current Architecture
+
+- Entry: `research-roadmap` CLI
+- Pipeline mode: single entry + internal multi-agent orchestration
+- Agents:
+  - Content Analyzer
+  - Approval Gate
+  - Logic Designer
+  - Prompt Styler
+  - Image Generator
+
+## Install
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -e .
+```
+
+## Run
+
+```powershell
+research-roadmap --input "your.docx" --style both --backend mock
+```
+
+Interactive approval:
+- `a`: approve
+- `e`: edit
+- `r`: reject
+
+## OpenAI Image Generation
+
+```powershell
+$env:OPENAI_API_KEY="<your_key>"
+research-roadmap --input "notes.txt" --style both --backend openai --generate-image
+```
+
+When references are available, the workflow uses edit-with-references mode (`images.edit`) so style is driven by real reference images.
+
+## Routing + Prompt Controls
+
+Stage-wise model routing:
+
+```powershell
+research-roadmap --input "notes.txt" --style both --routing-config "configs/model_routing.example.json"
+```
+
+Complexity mode:
+
+```powershell
+research-roadmap --input "notes.txt" --style both --complexity-mode simplified
+```
+
+- `auto`: detect dense structures and simplify automatically
+- `simplified`: force cleaner high-level flow
+- `detailed`: keep richer branch details
+
+Prompt mode:
+
+```powershell
+research-roadmap --input "notes.txt" --style both --prompt-mode minimal
+```
+
+- `minimal`: short reference-first prompt (recommended)
+- `full`: expanded instruction prompt
+
+## Reference Library
+
+Style-based selection:
+
+```powershell
+research-roadmap --input "notes.txt" --style both --reference-dir "assets/reference_library" --max-references-per-style 6
+```
+
+Per-style overrides:
+
+```powershell
+research-roadmap --input "notes.txt" --style both --reference-dir "assets/reference_library" --max-references-research 6 --max-references-presentation 3
+```
+
+Default behavior is strict style matching (no cross-style fallback).  
+Allow cross-style fallback:
+
+```powershell
+research-roadmap --input "notes.txt" --style both --reference-dir "assets/reference_library" --allow-cross-style-references
+```
+
+## GitHub Skill Assignment
+
+Use assignment config:
+
+```powershell
+research-roadmap --input "notes.txt" --style both --skills-config "configs/agent_skill_assignments.github.json" --max-skills-per-agent 3
+```
+
+Refresh skill catalog:
+
+```powershell
+python scripts/refresh_github_skills.py
+# or
+refresh-skill-catalog
+```
+
+## Output
+
+Outputs are written under `outputs/<timestamp>/`:
+- `analysis.json`
+- `analysis_approved.json`
+- `roadmap_plan.json`
+- `model_routing.json`
+- `reference_selection.json`
+- `agent_skill_assignments.json`
+- `agent_skill_assignments_selected.json`
+- `agent_execution_profile.json`
+- `prompts_<style>.json`
+- optional generated images

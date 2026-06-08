@@ -1,0 +1,3 @@
+[console_scripts]
+refresh-skill-catalog = research_roadmap.skills.catalog_refresh:main
+research-roadmap = research_roadmap.cli:main
