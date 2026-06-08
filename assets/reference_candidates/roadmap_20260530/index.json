@@ -1,0 +1,72 @@
+﻿[
+    {
+        "id":  "01",
+        "title":  "Smart Urban Living Labs Methodology",
+        "article_url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8539676/",
+        "image_url":  "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/6877/8539676/b39145b448cd/sensors-21-06712-g001.jpg",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_candidates\\roadmap_20260530\\01_Smart_Urban_Living_Labs_Methodology.jpg"
+    },
+    {
+        "id":  "02",
+        "title":  "One Health Research Translation Framework",
+        "article_url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9754929/",
+        "image_url":  "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d614/9754929/d01fd945e84f/gr1.jpg",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_candidates\\roadmap_20260530\\02_One_Health_Research_Translation_Framework.jpg"
+    },
+    {
+        "id":  "03",
+        "title":  "Dynamic Map for Therapeutic Development",
+        "article_url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5866991/",
+        "image_url":  "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0ce7/5866991/f7f45580ebe1/CTS-11-166-g001.jpg",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_candidates\\roadmap_20260530\\03_Dynamic_Map_for_Therapeutic_Development.jpg"
+    },
+    {
+        "id":  "04",
+        "title":  "Lab-On-Fiber Technology Roadmap",
+        "article_url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC7506742/",
+        "image_url":  "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/efd7/7506742/4ac9900abae6/sensors-20-04705-g001.jpg",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_candidates\\roadmap_20260530\\04_Lab_On_Fiber_Technology_Roadmap.jpg"
+    },
+    {
+        "id":  "05",
+        "title":  "QERI Implementation Roadmap",
+        "article_url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6750196/",
+        "image_url":  "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0f6e/6750196/8de8f10e78f9/mlr-57-s286-g001.jpg",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_candidates\\roadmap_20260530\\05_QERI_Implementation_Roadmap.jpg"
+    },
+    {
+        "id":  "06",
+        "title":  "CeHRes Roadmap 2.0",
+        "article_url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC11773290/",
+        "image_url":  "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4076/11773290/b875a2b366ba/jmir_v27i1e59601_fig1.jpg",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_candidates\\roadmap_20260530\\06_CeHRes_Roadmap_2_0.jpg"
+    },
+    {
+        "id":  "07",
+        "title":  "Okur-Chung Syndrome Research Roadmap",
+        "article_url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC11273705/",
+        "image_url":  "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d295/11273705/04ca0db97175/10.1177_26330040241249763-fig1.jpg",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_candidates\\roadmap_20260530\\07_Okur_Chung_Syndrome_Research_Roadmap.jpg"
+    },
+    {
+        "id":  "08",
+        "title":  "FAIR Data Community Action Roadmap",
+        "article_url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC10808404/",
+        "image_url":  "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/12f6/10808404/39e99f0060d1/43577_2023_498_Fig1_HTML.jpg",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_candidates\\roadmap_20260530\\08_FAIR_Data_Community_Action_Roadmap.jpg"
+    },
+    {
+        "id":  "09",
+        "title":  "Roadmap to Patient Engagement",
+        "article_url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8610524/",
+        "image_url":  "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5978/8610524/e87775e679f7/NEURCLINPRACT2020067736FFU1.jpg",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_candidates\\roadmap_20260530\\09_Roadmap_to_Patient_Engagement.jpg"
+    },
+    {
+        "id":  "10",
+        "title":  "Measurement Roadmap for Implementation Practice",
+        "article_url":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC12781905/",
+        "image_url":  "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5f38/13216156/fbc2269c04b5/43477_2025_189_Fig1_HTML.jpg",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_candidates\\roadmap_20260530\\10_Measurement_Roadmap_for_Implementation_Practice.jpg"
+    }
+]

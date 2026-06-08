@@ -1,0 +1,20 @@
+{
+  "stages": {
+    "analysis": {
+      "backend": "mock",
+      "model": "mock-analysis"
+    },
+    "logic": {
+      "backend": "mock",
+      "model": "mock-logic"
+    },
+    "image": {
+      "backend": "mock",
+      "model": "mock-image",
+      "style_models": {
+        "research": "mock-image-research",
+        "presentation": "mock-image-presentation"
+      }
+    }
+  }
+}

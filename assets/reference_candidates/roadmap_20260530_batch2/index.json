@@ -1,0 +1,162 @@
+﻿[
+    {
+        "id":  "C01",
+        "lang":  "zh",
+        "title":  "AI生成-课题研究路线图",
+        "source_page":  "https://www.processon.com/view/69ddf85fdabcfe56dc657da1",
+        "image_url":  "https://po-img.processon.com/chart_image/template/thumb/69de1b150ba15078daf3bed8.png?tid=69ddf85fdabcfe56dc657da1",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_candidates\\roadmap_20260530_batch2\\C01_AI生成_课题研究路线图.png"
+    },
+    {
+        "id":  "C02",
+        "lang":  "zh",
+        "title":  "人工智能技术发展路线图",
+        "source_page":  "https://www.processon.com/view/69bcff403579036256df04af",
+        "image_url":  "https://po-img.processon.com/chart_image/template/thumb/69bd02c117c24b344c5f6c10.png?tid=69bcff403579036256df04af",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_candidates\\roadmap_20260530_batch2\\C02_人工智能技术发展路线图.png"
+    },
+    {
+        "id":  "C03",
+        "lang":  "zh",
+        "title":  "生物医学实验技术路线图",
+        "source_page":  "https://www.processon.com/view/67c83ec6e0a41c3c4037cd21",
+        "image_url":  "https://po-img.processon.com/chart_image/template/thumb/699ad88a522fdd14dab4fbc1.png?tid=67c83ec6e0a41c3c4037cd21",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_candidates\\roadmap_20260530_batch2\\C03_生物医学实验技术路线图.png"
+    },
+    {
+        "id":  "C04",
+        "lang":  "zh",
+        "title":  "大模型训练与推理全栈知识体系",
+        "source_page":  "https://www.processon.com/view/69b7a61a33a65153528f11e5",
+        "image_url":  "https://po-img.processon.com/chart_image/template/thumb/69bb5b97a2bf406c230e6177.png?tid=69b7a61a33a65153528f11e5",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_candidates\\roadmap_20260530_batch2\\C04_大模型训练与推理全栈知识体系.png"
+    },
+    {
+        "id":  "C05",
+        "lang":  "zh",
+        "title":  "大数据计算平台-数据流图",
+        "source_page":  "https://www.processon.com/view/6908128d10bcf45f321a778a",
+        "image_url":  "https://po-img.processon.com/chart_image/template/thumb/6a17fd5489357d5a2e338328.png?tid=6908128d10bcf45f321a778a",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_candidates\\roadmap_20260530_batch2\\C05_大数据计算平台_数据流图.png"
+    },
+    {
+        "id":  "C06",
+        "lang":  "zh",
+        "title":  "数据预处理全流程指南",
+        "source_page":  "https://www.processon.com/view/6a02f8bd6c741a598e7193c7",
+        "image_url":  "https://po-img.processon.com/chart_image/template/thumb/6a17ec3689357d5a2e334d2b.png?tid=6a02f8bd6c741a598e7193c7",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_candidates\\roadmap_20260530_batch2\\C06_数据预处理全流程指南.png"
+    },
+    {
+        "id":  "C07",
+        "lang":  "zh",
+        "title":  "Hadoop-MapReduce 工作流程图",
+        "source_page":  "https://www.processon.com/view/62bcf2827d9c08073522dd0e",
+        "image_url":  "https://po-img.processon.com/chart_image/template/thumb/64f6d42c73480a1599188f69.png?tid=62bcf2827d9c08073522dd0e",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_candidates\\roadmap_20260530_batch2\\C07_Hadoop_MapReduce_工作流程图.png"
+    },
+    {
+        "id":  "C08",
+        "lang":  "zh",
+        "title":  "HadoopHDFS 工作流程图",
+        "source_page":  "https://www.processon.com/view/69a5399b80c2de425136c103",
+        "image_url":  "https://po-img.processon.com/chart_image/template/thumb/69a67b2f312dfe698213a52b.png?tid=69a5399b80c2de425136c103",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_candidates\\roadmap_20260530_batch2\\C08_HadoopHDFS_工作流程图.png"
+    },
+    {
+        "id":  "C09",
+        "lang":  "zh",
+        "title":  "高级项目经理-各个管理流程数据流向图",
+        "source_page":  "https://www.processon.com/view/65a09c6265d15f64a98f99cb",
+        "image_url":  "https://po-img.processon.com/chart_image/template/thumb/664ffab26daf3a586ac7cfc3.png?tid=65a09c6265d15f64a98f99cb",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_candidates\\roadmap_20260530_batch2\\C09_高级项目经理_各个管理流程数据流向图.png"
+    },
+    {
+        "id":  "C10",
+        "lang":  "zh",
+        "title":  "研发项目工作流程1",
+        "source_page":  "https://www.processon.com/view/69b4e414a603a83280e5d586",
+        "image_url":  "https://po-img.processon.com/chart_image/template/thumb/69c47a1d570ada05a4f1fe3d.png?tid=69b4e414a603a83280e5d586",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_candidates\\roadmap_20260530_batch2\\C10_研发项目工作流程1.png"
+    },
+    {
+        "id":  "E01",
+        "lang":  "en",
+        "title":  "Multi-modal biomarker roadmap in Parkinsons disease",
+        "source_page":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC13217808/",
+        "image_url":  "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/be34/13217808/12e7f762fba8/40035_2026_558_Fig1_HTML.jpg",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_candidates\\roadmap_20260530_batch2\\E01_Multi_modal_biomarker_roadmap_in_Parkinsons_disease.jpg"
+    },
+    {
+        "id":  "E02",
+        "lang":  "en",
+        "title":  "Integrated Lifecycle Roadmap for patient-centric endpoints",
+        "source_page":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC13206088/",
+        "image_url":  "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8738/13206088/645cce5fd020/healthcare-14-01299-g001.jpg",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_candidates\\roadmap_20260530_batch2\\E02_Integrated_Lifecycle_Roadmap_for_patient_centric_endpoints.jpg"
+    },
+    {
+        "id":  "E03",
+        "lang":  "en",
+        "title":  "Computational roadmap for lipidomics workflows",
+        "source_page":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC13208769/",
+        "image_url":  "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5a18/13208769/0055f8aba63d/metabolites-16-00288-g001.jpg",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_candidates\\roadmap_20260530_batch2\\E03_Computational_roadmap_for_lipidomics_workflows.jpg"
+    },
+    {
+        "id":  "E04",
+        "lang":  "en",
+        "title":  "Strategic roadmap for construction automation",
+        "source_page":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC13184074/",
+        "image_url":  "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8377/13184074/329ae97c90d3/41598_2026_46773_Fig1_HTML.jpg",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_candidates\\roadmap_20260530_batch2\\E04_Strategic_roadmap_for_construction_automation.jpg"
+    },
+    {
+        "id":  "E05",
+        "lang":  "en",
+        "title":  "Hospital digital transformation roadmap",
+        "source_page":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC13065047/",
+        "image_url":  "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b985/13065047/a1095e93a104/pone.0344555.g001.jpg",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_candidates\\roadmap_20260530_batch2\\E05_Hospital_digital_transformation_roadmap.jpg"
+    },
+    {
+        "id":  "E06",
+        "lang":  "en",
+        "title":  "Roadmap for reusable research software",
+        "source_page":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC13043711/",
+        "image_url":  "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8385/13043711/fa1d4b2b1059/41597_2026_6705_Fig1_HTML.jpg",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_candidates\\roadmap_20260530_batch2\\E06_Roadmap_for_reusable_research_software.jpg"
+    },
+    {
+        "id":  "E07",
+        "lang":  "en",
+        "title":  "Agile science roadmap for AI ethics in ICU",
+        "source_page":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC13016272/",
+        "image_url":  "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5ed7/13016272/af96fed4f7be/nihms-2147497-f0001.jpg",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_candidates\\roadmap_20260530_batch2\\E07_Agile_science_roadmap_for_AI_ethics_in_ICU.jpg"
+    },
+    {
+        "id":  "E08",
+        "lang":  "en",
+        "title":  "Organoid and organ-on-chip translational roadmap",
+        "source_page":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC13030031/",
+        "image_url":  "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8a1b/13030031/4f3b83622ee2/toxins-18-00149-g001.jpg",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_candidates\\roadmap_20260530_batch2\\E08_Organoid_and_organ_on_chip_translational_roadmap.jpg"
+    },
+    {
+        "id":  "E09",
+        "lang":  "en",
+        "title":  "Clinical AI agents roadmap in nephrology",
+        "source_page":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC13073393/",
+        "image_url":  "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3454/13073393/88b60893712d/jcm-15-02576-g001.jpg",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_candidates\\roadmap_20260530_batch2\\E09_Clinical_AI_agents_roadmap_in_nephrology.jpg"
+    },
+    {
+        "id":  "E10",
+        "lang":  "en",
+        "title":  "Roadmap for glioblastoma bioelectronics monitoring",
+        "source_page":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC12988838/",
+        "image_url":  "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4d01/12988838/f329e9dc5f82/ABPID9-000010-010902_1-g001.jpg",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_candidates\\roadmap_20260530_batch2\\E10_Roadmap_for_glioblastoma_bioelectronics_monitoring.jpg"
+    }
+]

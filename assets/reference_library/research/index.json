@@ -1,0 +1,100 @@
+﻿[
+    {
+        "id":  "R-20260530-10",
+        "title":  "Measurement Roadmap for Implementation Practice",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_library\\research\\research_complex_10_measurement_roadmap.jpg",
+        "source_article":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC12781905/",
+        "source_image":  "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5f38/13216156/fbc2269c04b5/43477_2025_189_Fig1_HTML.jpg",
+        "selected_on":  "2026-05-30"
+    },
+    {
+        "id":  "R-2026-05-30-C05",
+        "source_candidate_no":  5,
+        "title":  "大数据计算平台-数据流图",
+        "lang":  "zh",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_library\\research\\research__大数据计算平台_数据流图.png",
+        "source_page":  "https://www.processon.com/view/6908128d10bcf45f321a778a",
+        "source_image":  "https://po-img.processon.com/chart_image/template/thumb/6a17fd5489357d5a2e338328.png?tid=6908128d10bcf45f321a778a",
+        "selected_on":  "2026-05-30"
+    },
+    {
+        "id":  "R-2026-05-30-C07",
+        "source_candidate_no":  7,
+        "title":  "Hadoop-MapReduce 工作流程图",
+        "lang":  "zh",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_library\\research\\research__Hadoop_MapReduce_工作流程图.png",
+        "source_page":  "https://www.processon.com/view/62bcf2827d9c08073522dd0e",
+        "source_image":  "https://po-img.processon.com/chart_image/template/thumb/64f6d42c73480a1599188f69.png?tid=62bcf2827d9c08073522dd0e",
+        "selected_on":  "2026-05-30"
+    },
+    {
+        "id":  "R-2026-05-30-C08",
+        "source_candidate_no":  8,
+        "title":  "HadoopHDFS 工作流程图",
+        "lang":  "zh",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_library\\research\\research__HadoopHDFS_工作流程图.png",
+        "source_page":  "https://www.processon.com/view/69a5399b80c2de425136c103",
+        "source_image":  "https://po-img.processon.com/chart_image/template/thumb/69a67b2f312dfe698213a52b.png?tid=69a5399b80c2de425136c103",
+        "selected_on":  "2026-05-30"
+    },
+    {
+        "id":  "R-2026-05-30-C09",
+        "source_candidate_no":  9,
+        "title":  "高级项目经理-各个管理流程数据流向图",
+        "lang":  "zh",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_library\\research\\research__高级项目经理_各个管理流程数据流向图.png",
+        "source_page":  "https://www.processon.com/view/65a09c6265d15f64a98f99cb",
+        "source_image":  "https://po-img.processon.com/chart_image/template/thumb/664ffab26daf3a586ac7cfc3.png?tid=65a09c6265d15f64a98f99cb",
+        "selected_on":  "2026-05-30"
+    },
+    {
+        "id":  "R-2026-05-30-E02",
+        "source_candidate_no":  12,
+        "title":  "Integrated Lifecycle Roadmap for patient-centric endpoints",
+        "lang":  "en",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_library\\research\\research__Integrated_Lifecycle_Roadmap_for_patient_centric_endpoints.jpg",
+        "source_page":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC13206088/",
+        "source_image":  "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8738/13206088/645cce5fd020/healthcare-14-01299-g001.jpg",
+        "selected_on":  "2026-05-30"
+    },
+    {
+        "id":  "R-2026-05-30-E03",
+        "source_candidate_no":  13,
+        "title":  "Computational roadmap for lipidomics workflows",
+        "lang":  "en",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_library\\research\\research__Computational_roadmap_for_lipidomics_workflows.jpg",
+        "source_page":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC13208769/",
+        "source_image":  "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5a18/13208769/0055f8aba63d/metabolites-16-00288-g001.jpg",
+        "selected_on":  "2026-05-30"
+    },
+    {
+        "id":  "R-2026-05-30-E04",
+        "source_candidate_no":  14,
+        "title":  "Strategic roadmap for construction automation",
+        "lang":  "en",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_library\\research\\research__Strategic_roadmap_for_construction_automation.jpg",
+        "source_page":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC13184074/",
+        "source_image":  "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8377/13184074/329ae97c90d3/41598_2026_46773_Fig1_HTML.jpg",
+        "selected_on":  "2026-05-30"
+    },
+    {
+        "id":  "R-2026-05-30-E08",
+        "source_candidate_no":  18,
+        "title":  "Organoid and organ-on-chip translational roadmap",
+        "lang":  "en",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_library\\research\\research__Organoid_and_organ_on_chip_translational_roadmap.jpg",
+        "source_page":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC13030031/",
+        "source_image":  "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8a1b/13030031/4f3b83622ee2/toxins-18-00149-g001.jpg",
+        "selected_on":  "2026-05-30"
+    },
+    {
+        "id":  "R-2026-05-30-E10",
+        "source_candidate_no":  20,
+        "title":  "Roadmap for glioblastoma bioelectronics monitoring",
+        "lang":  "en",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_library\\research\\research__Roadmap_for_glioblastoma_bioelectronics_monitoring.jpg",
+        "source_page":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC12988838/",
+        "source_image":  "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4d01/12988838/f329e9dc5f82/ABPID9-000010-010902_1-g001.jpg",
+        "selected_on":  "2026-05-30"
+    }
+]

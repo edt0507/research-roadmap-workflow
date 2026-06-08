@@ -1,0 +1,20 @@
+{
+  "stages": {
+    "analysis": {
+      "backend": "openai",
+      "model": "gpt-4.1-mini"
+    },
+    "logic": {
+      "backend": "openai",
+      "model": "gpt-4.1"
+    },
+    "image": {
+      "backend": "openai",
+      "model": "gpt-image-1",
+      "style_models": {
+        "research": "gpt-image-1",
+        "presentation": "gpt-image-1"
+      }
+    }
+  }
+}

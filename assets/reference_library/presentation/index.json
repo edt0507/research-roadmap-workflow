@@ -1,0 +1,42 @@
+﻿[
+    {
+        "id":  "P-2026-05-30-C02",
+        "source_candidate_no":  2,
+        "title":  "人工智能技术发展路线图",
+        "lang":  "zh",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_library\\presentation\\ppt__人工智能技术发展路线图.png",
+        "source_page":  "https://www.processon.com/view/69bcff403579036256df04af",
+        "source_image":  "https://po-img.processon.com/chart_image/template/thumb/69bd02c117c24b344c5f6c10.png?tid=69bcff403579036256df04af",
+        "selected_on":  "2026-05-30"
+    },
+    {
+        "id":  "P-2026-05-30-C06",
+        "source_candidate_no":  6,
+        "title":  "数据预处理全流程指南",
+        "lang":  "zh",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_library\\presentation\\ppt__数据预处理全流程指南.png",
+        "source_page":  "https://www.processon.com/view/6a02f8bd6c741a598e7193c7",
+        "source_image":  "https://po-img.processon.com/chart_image/template/thumb/6a17ec3689357d5a2e334d2b.png?tid=6a02f8bd6c741a598e7193c7",
+        "selected_on":  "2026-05-30"
+    },
+    {
+        "id":  "P-2026-05-30-E01",
+        "source_candidate_no":  11,
+        "title":  "Multi-modal biomarker roadmap in Parkinsons disease",
+        "lang":  "en",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_library\\presentation\\ppt__Multi_modal_biomarker_roadmap_in_Parkinsons_disease.jpg",
+        "source_page":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC13217808/",
+        "source_image":  "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/be34/13217808/12e7f762fba8/40035_2026_558_Fig1_HTML.jpg",
+        "selected_on":  "2026-05-30"
+    },
+    {
+        "id":  "P-2026-05-30-E10",
+        "source_candidate_no":  20,
+        "title":  "Roadmap for glioblastoma bioelectronics monitoring",
+        "lang":  "en",
+        "local_path":  "C:\\Users\\TF\\Documents\\科研路线图自动绘制\\assets\\reference_library\\presentation\\ppt__Roadmap_for_glioblastoma_bioelectronics_monitoring.jpg",
+        "source_page":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC12988838/",
+        "source_image":  "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4d01/12988838/f329e9dc5f82/ABPID9-000010-010902_1-g001.jpg",
+        "selected_on":  "2026-05-30"
+    }
+]

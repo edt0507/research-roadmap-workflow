@@ -1,0 +1,156 @@
+{
+  "generated_at": "2026-05-30",
+  "sources": [
+    "https://api.github.com/repos/anthropics/skills/contents/skills",
+    "https://api.github.com/repos/openai/skills/contents/skills"
+  ],
+  "skills": [
+    {
+      "id": "openai-pdf",
+      "provider": "openai",
+      "repo": "openai/skills",
+      "skill_name": "pdf",
+      "skill_url": "https://github.com/openai/skills/blob/main/skills/.curated/pdf/SKILL.md",
+      "license": "Apache-2.0",
+      "usage_mode": "allow_local_copy",
+      "fit_score": 92,
+      "tags": [
+        "document-parsing",
+        "layout-review",
+        "pdf",
+        "research-summary-input"
+      ],
+      "reason": "Useful for robust document ingestion and layout-aware extraction. (Use when tasks involve reading, creating, or reviewing PDF files where rendering and layout matter; prefer visual checks by rendering pages (Poppler) and use Python tools such as `reportlab`, `pdfplumber`, and `pypdf` for generation and extraction.)",
+      "compliance_note": ""
+    },
+    {
+      "id": "openai-define-goal",
+      "provider": "openai",
+      "repo": "openai/skills",
+      "skill_name": "define-goal",
+      "skill_url": "https://github.com/openai/skills/blob/main/skills/.curated/define-goal/SKILL.md",
+      "license": "Apache-2.0",
+      "usage_mode": "allow_local_copy",
+      "fit_score": 90,
+      "tags": [
+        "goal-definition",
+        "approval-gate",
+        "acceptance-criteria"
+      ],
+      "reason": "Directly matches feasibility confirmation and success-criteria clarification. (Help the user define a concrete, measurable goal before starting work, especially when they ask to use the goal tool, create a goal, set an objective, clarify success criteria, or turn a fuzzy intention into a quantitative outcome. Use this skill for goal creation and goal refinement only; it does not manage durable snapshots, decision logs, or long-running execution artifacts.)",
+      "compliance_note": ""
+    },
+    {
+      "id": "openai-imagegen",
+      "provider": "openai",
+      "repo": "openai/skills",
+      "skill_name": "imagegen",
+      "skill_url": "https://github.com/openai/skills/blob/main/skills/.system/imagegen/SKILL.md",
+      "license": "Apache-2.0",
+      "usage_mode": "allow_local_copy",
+      "fit_score": 95,
+      "tags": [
+        "image-generation",
+        "style-transfer",
+        "reference-image",
+        "raster-output"
+      ],
+      "reason": "Best match for prompt-to-image generation with reference-aware workflows. (Generate or edit raster images when the task benefits from AI-created bitmap visuals such as photos, illustrations, textures, sprites, mockups, or transparent-background cutouts. Use when Codex should create a brand-new image, transform an existing image, or derive visual variants from references, and the output should be a bitmap asset rather than repo-native code or vector. Do not use when the task is better handled by editing existing SVG/vector/code-native assets, extending an established icon or logo system, or building the visual directly in HTML/CSS/canvas.)",
+      "compliance_note": ""
+    },
+    {
+      "id": "anthropic-pptx",
+      "provider": "anthropics",
+      "repo": "anthropics/skills",
+      "skill_name": "pptx",
+      "skill_url": "https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md",
+      "license": "Anthropic Proprietary",
+      "usage_mode": "link_only_review",
+      "fit_score": 88,
+      "tags": [
+        "pptx",
+        "slide-extraction",
+        "presentation-design"
+      ],
+      "reason": "Very strong PPTX parsing and slide-quality workflow reference. (Use this skill any time a .pptx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting text from any .pptx file (even if the extracted content will be used elsewhere, like in an email or summary); editing, modifying, or updating existing presentations; combining or splitting slide files; working with templates, layouts, speaker notes, or comments. Trigger whenever the user mentions \\\"deck,\\\" \\\"slides,\\\" \\\"presentation,\\\" or references a .pptx filename, regardless of what they plan to do with the content afterward. If a .pptx file needs to be opened, created, or touched, use this skill.)",
+      "compliance_note": "Anthropic LICENSE restricts extraction/copying outside their service; keep as reference link only."
+    },
+    {
+      "id": "anthropic-docx",
+      "provider": "anthropics",
+      "repo": "anthropics/skills",
+      "skill_name": "docx",
+      "skill_url": "https://github.com/anthropics/skills/blob/main/skills/docx/SKILL.md",
+      "license": "Anthropic Proprietary",
+      "usage_mode": "link_only_review",
+      "fit_score": 84,
+      "tags": [
+        "docx",
+        "document-editing",
+        "text-extraction"
+      ],
+      "reason": "Practical DOCX handling patterns for enterprise-style documents. (Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files). Triggers include: any mention of 'Word doc', 'word document', '.docx', or requests to produce professional documents with formatting like tables of contents, headings, page numbers, or letterheads. Also use when extracting or reorganizing content from .docx files, inserting or replacing images in documents, performing find-and-replace in Word files, working with tracked changes or comments, or converting content into a polished Word document. If the user asks for a 'report', 'memo', 'letter', 'template', or similar deliverable as a Word or .docx file, use this skill. Do NOT use for PDFs, spreadsheets, Google Docs, or general coding tasks unrelated to document generation.)",
+      "compliance_note": "Anthropic LICENSE restricts extraction/copying outside their service; keep as reference link only."
+    },
+    {
+      "id": "anthropic-theme-factory",
+      "provider": "anthropics",
+      "repo": "anthropics/skills",
+      "skill_name": "theme-factory",
+      "skill_url": "https://github.com/anthropics/skills/blob/main/skills/theme-factory/SKILL.md",
+      "license": "Apache-2.0",
+      "usage_mode": "allow_local_copy",
+      "fit_score": 80,
+      "tags": [
+        "theme",
+        "presentation-design",
+        "style-system"
+      ],
+      "reason": "Helpful theme selection framework for presentation-style outputs. (Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fonts that you can apply to any artifact that has been creating, or can generate a new theme on-the-fly.)",
+      "compliance_note": ""
+    },
+    {
+      "id": "anthropic-canvas-design",
+      "provider": "anthropics",
+      "repo": "anthropics/skills",
+      "skill_name": "canvas-design",
+      "skill_url": "https://github.com/anthropics/skills/blob/main/skills/canvas-design/SKILL.md",
+      "license": "Apache-2.0",
+      "usage_mode": "allow_local_copy",
+      "fit_score": 74,
+      "tags": [
+        "visual-philosophy",
+        "design-language",
+        "art-direction"
+      ],
+      "reason": "Useful inspiration for visual language exploration. (Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying existing artists' work to avoid copyright violations.)",
+      "compliance_note": ""
+    }
+  ],
+  "agent_mapping": {
+    "input_loader": [
+      "openai-pdf",
+      "anthropic-pptx",
+      "anthropic-docx"
+    ],
+    "content_analyzer": [
+      "openai-pdf",
+      "openai-define-goal"
+    ],
+    "approval_gate": [
+      "openai-define-goal"
+    ],
+    "logic_designer": [
+      "openai-define-goal",
+      "anthropic-theme-factory"
+    ],
+    "prompt_styler": [
+      "openai-imagegen",
+      "anthropic-theme-factory",
+      "anthropic-canvas-design"
+    ],
+    "image_generator": [
+      "openai-imagegen"
+    ]
+  }
+}
